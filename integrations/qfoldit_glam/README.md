@@ -49,7 +49,7 @@ The current adapter does **not** claim:
 - a production DTI or DDI screening API;
 - an activity/affinity result for a specific molecule;
 - independent scientific acceptance;
-- Evidence 1.1 publication.
+- Evidence 1.2 publication.
 
 The repository contains DTI/DDI research modules, but those are not exposed by this first qFoldIT adapter. They require separate contracts, dataset manifests, benchmark protocols and integration tests.
 
